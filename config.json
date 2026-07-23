@@ -1,0 +1,4 @@
+{
+  "UseDB": false,
+  "DbConnectionString": "mysql://root:root@localhost:3306/aios"
+}
